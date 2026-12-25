@@ -1,13 +1,39 @@
-# IQ Son for Laravel Livewire
+<p align="center">
+  <a href="https://iqson.ai"><img src="https://raw.githubusercontent.com/iqsonai/iqson-livewire/main/art/logo.png" width="96" height="96" alt="IQ Son"></a>
+</p>
 
-A ready chat component for [Laravel Livewire](https://livewire.laravel.com) that talks to the [IQ Son API](https://iqson.ai/developer). Put one tag in a Blade page and your visitors can chat with an AI model, with the answer appearing word by word.
+<h1 align="center">IQ Son for Laravel Livewire</h1>
 
-- One tag: `<livewire:iqson-chat />`
-- Streaming answers
-- Your API key stays on the server
-- Per-visitor rate limit, so one visitor cannot spend your whole balance
-- Light and dark look, right-to-left languages, no CSS framework needed
-- English and Persian texts, easy to translate
+<p align="center">
+  An AI chat for your Laravel site in one Blade tag, with answers that appear word by word.
+</p>
+
+<p align="center">
+  <a href="https://packagist.org/packages/iqson/livewire"><img src="https://img.shields.io/packagist/v/iqson/livewire?label=version&color=2563eb" alt="Latest version"></a>
+  <a href="https://packagist.org/packages/iqson/livewire"><img src="https://img.shields.io/packagist/dt/iqson/livewire?label=installs&color=2563eb" alt="Installs"></a>
+  <a href="https://github.com/iqsonai/iqson-livewire/actions/workflows/test.yml"><img src="https://img.shields.io/github/actions/workflow/status/iqsonai/iqson-livewire/test.yml?branch=main&label=tests" alt="Tests"></a>
+  <a href="https://packagist.org/packages/iqson/livewire"><img src="https://img.shields.io/packagist/php-v/iqson/livewire?color=777bb4" alt="PHP version"></a>
+  <a href="https://github.com/iqsonai/iqson-livewire/blob/main/LICENSE"><img src="https://img.shields.io/packagist/l/iqson/livewire?color=16a34a" alt="License"></a>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iqsonai/iqson-livewire/main/art/chat.png" width="820" alt="The chat component in its light and dark look">
+</p>
+
+```blade
+<livewire:iqson-chat system="You answer questions about our shop." />
+```
+
+A ready chat component for [Laravel Livewire](https://livewire.laravel.com) that talks to the [IQ Son API](https://iqson.ai/developer).
+
+| | |
+| --- | --- |
+| **One tag** | `<livewire:iqson-chat />` and the chat is on your page |
+| **Streaming** | The answer shows piece by piece, as the model writes it |
+| **Safe key** | Your API key stays on the server and never reaches the browser |
+| **Rate limit** | A limit per visitor, so one visitor cannot spend your whole balance |
+| **Looks** | Light, dark or automatic, right-to-left languages, no CSS framework needed |
+| **Languages** | English and Persian texts, easy to translate |
 
 Works with Livewire 3 and 4, Laravel 11 to 13, PHP 8.2 or newer.
 
