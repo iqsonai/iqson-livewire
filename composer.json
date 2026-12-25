@@ -1,0 +1,42 @@
+{
+    "name": "iqson/livewire",
+    "description": "Laravel Livewire chat component for the IQ Son API: drop an AI chat with streaming answers into any Blade page.",
+    "type": "library",
+    "keywords": ["iqson", "laravel", "livewire", "ai", "chat", "llm", "chatbot", "streaming"],
+    "homepage": "https://iqson.ai/developer",
+    "license": "MIT",
+    "authors": [{ "name": "IQ Son", "email": "support@iqson.ai", "homepage": "https://iqson.ai" }],
+    "support": {
+        "issues": "https://github.com/iqsonai/iqson-livewire/issues",
+        "source": "https://github.com/iqsonai/iqson-livewire",
+        "docs": "https://iqson.ai/developer"
+    },
+    "require": {
+        "php": ">=8.2",
+        "illuminate/support": "^11.0|^12.0|^13.0",
+        "iqson/iqson": "^0.1",
+        "livewire/livewire": "^3.5|^4.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0|^10.0|^11.0",
+        "phpunit/phpunit": "^10.5|^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": { "IQSon\\Livewire\\": "src/" }
+    },
+    "autoload-dev": {
+        "psr-4": { "IQSon\\Livewire\\Tests\\": "tests/" }
+    },
+    "extra": {
+        "laravel": {
+            "providers": ["IQSon\\Livewire\\IQSonServiceProvider"],
+            "aliases": { "IQSon": "IQSon\\Livewire\\Facades\\IQSon" }
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
